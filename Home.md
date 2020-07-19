@@ -3,4 +3,4 @@
 あなたの名前を入力して、診断するボタンを押してください。
 
 ### 診断結果
-[こちら] (results)
+[こちら] ([results](https://github.com/auroraGreen/assessment/wiki/Results))
